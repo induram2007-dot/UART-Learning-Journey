@@ -20,6 +20,10 @@ Divider = 5208
 For 115200 Baud (at 50 MHz):
 50,000,000 / 115200 = 434.02
 Divider = 434
+
+Baud Rate Mismatch:
+If the transmitter and receiver do not agree on the baud rate, the receiver will sample the line at the wrong time intervals. This causes data corruption and framing errors (where the receiver misses the expected stop bit).
+
 3. Module Ports Plan
 
 Inputs:
